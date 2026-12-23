@@ -258,7 +258,7 @@ details[open] .chevron { color: var(--violet); transform: rotate(90deg); }
 
   <h1>⚙️ Settings Catalog</h1>
   <div class="subtitle">Policy JSON ready to import.</div>
-  <div class="out">total 19 | click a row to download | most go to device groups, exceptions noted</div>
+  <div class="out">total 22 | click a row to download | most go to device groups, exceptions noted</div>
 
   <div class="sub">Security Hardening</div>
   <div class="sub-desc">Encryption, credentials, protocols, and account controls.</div>
@@ -372,6 +372,14 @@ details[open] .chevron { color: var(--violet); transform: rotate(90deg); }
   <a class="row" href="Win-Policy-D-ChromeMemoryOptimization.json" download>
     <span class="icon">🧠</span><span class="name">Chrome Memory Optimization</span>
     <span class="desc">Turns on memory saver so Chrome releases memory from idle tabs. System based, assign to device groups.</span>
+  </a>
+
+  <div class="sub">Azure Virtual Desktop</div>
+  <div class="sub-desc">Session host profiles and storage sign-in.</div>
+
+  <a class="row" href="Win-Policy-D-AVDFSLogix.json" download>
+    <span class="icon">🖥️</span><span class="name">AVD FSLogix</span>
+    <span class="desc">FSLogix profile containers on Azure Files plus cloud Kerberos ticket retrieval. Storage account and file share are both x placeholders, replace them or no profile mounts. Deletes the local profile when a container should apply, so back up anything living on the host first. System based, assign to a dynamic device group. The Deployment Kit builds one for names starting with gup-avd.</span>
   </a>
 
 </div>
